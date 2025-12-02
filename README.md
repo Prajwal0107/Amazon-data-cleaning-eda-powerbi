@@ -1,3 +1,16 @@
+Data Cleaning
+
+EDA
+
+Power BI
+
+Amazon Dataset
+
+Python Project
+
+
+
+
 📌 Amazon Data Cleaning, EDA & Power BI Dashboard
 
 This project involves cleaning Amazon product data, performing Exploratory Data Analysis (EDA), and creating an interactive Power BI dashboard to analyze product performance and sales trends.
